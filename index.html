@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Habit Tracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🌈 Smart Habit Tracker Pro</h1>
+    <p>Build consistency. Track progress. Stay motivated.</p>
+</header>
+
+<nav class="navbar">
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('habits')">Habits</button>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+</nav>
+
+<main>
+
+<section id="home" class="page">
+    <h2>Welcome</h2>
+    <p>Track your daily habits with beautiful animations and real-time progress tracking.</p>
+</section>
+
+<section id="habits" class="page hidden">
+    <h2>Your Habits</h2>
+    <ul id="habitList"></ul>
+</section>
+
+<section id="dashboard" class="page hidden">
+    <h2>Progress Overview</h2>
+
+    <div class="card">Total Habits <span id="total"></span></div>
+    <div class="card green">Completed <span id="completed"></span></div>
+    <div class="card red">Pending <span id="pending"></span></div>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <p class="percent-text"><span id="percent"></span>% Completed</p>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
